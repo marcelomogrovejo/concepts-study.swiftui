@@ -123,7 +123,7 @@ struct ContentView: View {
                 TextField("Enter search query...", text: $searchQuery)
                     .textFieldStyle(.roundedBorder)
                     .onChange(of: searchQuery) { _, newQuery in
-                        searchViewModel.search(query: newQuery)
+                        _ = searchViewModel.search(query: newQuery)
                     }
 
                 Button(action: {
